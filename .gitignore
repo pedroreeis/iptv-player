@@ -1,0 +1,12 @@
+pedro-home-tv/
+node_modules/
+.gradle/
+build/
+dist/
+local.properties
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+nodecast-tv-2.1.1/data/

@@ -1,0 +1,16 @@
+{
+  "id": "com.pedroflix.tv.service",
+  "description": "PEDROFLIX private IPTV network adapter",
+  "services": [
+    {
+      "name": "com.pedroflix.tv.service",
+      "description": "Downloads user-provided IPTV metadata without relaying video",
+      "commands": [
+        { "name": "fetchStart", "public": false },
+        { "name": "fetchChunk", "public": false },
+        { "name": "release", "public": false },
+        { "name": "clearCache", "public": false }
+      ]
+    }
+  ]
+}

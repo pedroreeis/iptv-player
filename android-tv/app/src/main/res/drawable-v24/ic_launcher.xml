@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Conversão vetorial fiel de webos-tv/assets-source/icon.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:pathData="M96,0H416A96,96 0,0 1,512 96V416A96,96 0,0 1,416 512H96A96,96 0,0 1,0 416V96A96,96 0,0 1,96 0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="512"
+                android:endY="512"
+                android:startColor="#FF181818"
+                android:startX="0"
+                android:startY="0"
+                android:endColor="#FF000000"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+    <!-- O SVG usa blur; esta segunda silhueta preserva o halo sem rasterização. -->
+    <path
+        android:fillAlpha="0.32"
+        android:fillColor="#E50914"
+        android:pathData="M154,98H291C374,98 423,142 423,214C423,293 369,337 280,337H248V414H154V98ZM248,173V263H281C312,263 329,247 329,218C329,189 312,173 281,173H248Z" />
+    <path android:pathData="M142,88H279C362,88 411,132 411,204C411,283 357,327 268,327H236V416H142V88ZM236,163V253H269C300,253 317,237 317,208C317,179 300,163 269,163H236Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="411"
+                android:endY="416"
+                android:startColor="#FFFF2631"
+                android:startX="142"
+                android:startY="88"
+                android:endColor="#FFB20710"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillAlpha="0.42"
+        android:fillColor="#FF3340"
+        android:pathData="M142,88H176V416H142Z" />
+</vector>

@@ -1,0 +1,7 @@
+<network-security-config>
+    <!-- Many personal IPTV providers only expose HTTP. Android's network policy is static and
+         cannot whitelist hosts entered at runtime, so cleartext is enabled solely for user-added
+         sources. Credentials and stream URLs can be exposed on untrusted networks; HTTPS remains
+         the recommended option whenever the provider supports it. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

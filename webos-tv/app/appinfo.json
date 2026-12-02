@@ -1,0 +1,15 @@
+{
+  "id": "com.pedroflix.tv",
+  "version": "1.0.0",
+  "vendor": "PEDROFLIX",
+  "type": "web",
+  "main": "index.html",
+  "title": "PEDROFLIX",
+  "icon": "assets/icon.png",
+  "largeIcon": "assets/large-icon.png",
+  "splashBackground": "assets/splash.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "transparent": false,
+  "requiredACG": []
+}

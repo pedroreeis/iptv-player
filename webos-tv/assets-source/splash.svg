@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#000"/>
+  <g transform="translate(704 276)">
+    <path d="M73 0h137c83 0 132 44 132 116 0 79-54 123-143 123h-32v89H73V0zm94 75v90h33c31 0 48-16 48-45 0-29-17-45-48-45h-33z" fill="#e50914"/>
+    <text x="256" y="236" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="74" font-weight="900" letter-spacing="8">PEDROFLIX</text>
+  </g>
+</svg>

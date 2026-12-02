@@ -1,0 +1,17 @@
+{
+  "name": "pedroflix-webos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PEDROFLIX IPTV client for LG webOS TV",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check-project.js",
+    "package:webos": "node scripts/package-webos.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@webos-tools/cli": "^3.2.1"
+  }
+}
