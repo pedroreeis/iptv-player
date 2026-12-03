@@ -354,8 +354,8 @@ fun PedroflixApp(viewModel: MainViewModel) {
         Column(Modifier.padding(26.dp), verticalArrangement = Arrangement.spacedBy(13.dp)) {
             Text(progress.title, color = Color.White, fontSize = 23.sp, fontWeight = FontWeight.Bold)
             Text(progress.detail, color = Color(0xFFE0E0E4), fontSize = 16.sp)
-            LinearProgressIndicator(Modifier.fillMaxWidth().height(7.dp), color = MaterialTheme.col, color = Color(0xFF9F9FA7)orScheme.primary, trackColor = Color(0xFF3B3B42))
-            Text("O tempo depende do tamanho do catálogo e da resposta do provedor.", fontSize = 12.sp)
+            LinearProgressIndicator(Modifier.fillMaxWidth().height(7.dp), color = MaterialTheme.colorScheme.primary, trackColor = Color(0xFF3B3B42))
+            Text("O tempo depende do tamanho do catálogo e da resposta do provedor.", color = Color(0xFF9F9FA7), fontSize = 12.sp)
         }
     }
 }
